@@ -1,3 +1,5 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
 client_id = "92b32ea51826a8b54e26af9ea5445fda"
 name = "cod-function"
 application_url = "https://shopify.dev/apps/default-app-home"
@@ -5,13 +7,13 @@ embedded = true
 
 [build]
 automatically_update_urls_on_dev = true
-include_config_on_deploy = true
 
 [webhooks]
 api_version = "2026-07"
 
 [access_scopes]
-scopes = "write_payment_customizations,read_payment_customizations"
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "read_payment_customizations,write_payment_customizations"
 
 [auth]
-redirect_urls = ["https://shopify.dev/apps/default-app-home/api/auth"]
+redirect_urls = [ "https://shopify.dev/apps/default-app-home/api/auth" ]
